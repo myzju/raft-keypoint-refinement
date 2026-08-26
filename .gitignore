@@ -1,0 +1,30 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets and downloaded assets
+data/*
+!data/README.md
+
+# Generated artifacts: keep only compact final summaries
+outputs/*
+!outputs/keypoint_optimized_200/
+outputs/keypoint_optimized_200/*
+!outputs/keypoint_optimized_200/summary.json
+!outputs/keypoint_optimized_200/paired_statistics.json
+!outputs/keypoint_optimized_200/epe_comparison.png
+!outputs/keypoint_optimized_200/paired_epe_change_histograms.png
+
+*.zip
+*.tar
+*.tar.gz
+*.pth
+*.pt
+*.ckpt
+

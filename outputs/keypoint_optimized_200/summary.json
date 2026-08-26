@@ -1,0 +1,38 @@
+{
+  "samples": 200,
+  "parameters": {
+    "fb_threshold": 0.5,
+    "radius": 3,
+    "strength": 0.75
+  },
+  "regions": {
+    "all": {
+      "count": 18375136,
+      "raft_epe": 13.131015922337388,
+      "refined_epe": 13.102757792184583,
+      "epe_change_percent": -0.21520140040904773,
+      "raft_fl_all_percent": 41.3706761136353,
+      "refined_fl_all_percent": 40.98391435034821,
+      "fl_change_points": -0.38676176328709033
+    },
+    "orb": {
+      "count": 31640,
+      "raft_epe": 6.733124561877227,
+      "refined_epe": 5.625329675800467,
+      "epe_change_percent": -16.452909431515128,
+      "raft_fl_all_percent": 39.14981036662453,
+      "refined_fl_all_percent": 24.70606826801517,
+      "fl_change_points": -14.44374209860936
+    },
+    "edge": {
+      "count": 5646487,
+      "raft_epe": 11.077086682161923,
+      "refined_epe": 11.00729048126912,
+      "epe_change_percent": -0.6300952849380507,
+      "raft_fl_all_percent": 39.412080467023124,
+      "refined_fl_all_percent": 38.45192594970997,
+      "fl_change_points": -0.9601545173131569
+    }
+  },
+  "mean_reliable_lk_points_per_image": 829.375
+}
